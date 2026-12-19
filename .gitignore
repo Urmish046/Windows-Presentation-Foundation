@@ -6,8 +6,8 @@
 *.sln.docstates
 
 # Build output
-[Bb]in/
-[Oo]bj/
+**/bin/
+**/obj/
 
 # IDE and temporary files
 *.tmp
